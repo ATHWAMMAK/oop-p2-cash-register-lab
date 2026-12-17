@@ -34,8 +34,8 @@ class CashRegister:
         if not self.previous_transactions or self.discount == 0:
             print("There is no discount to apply.")
             return
-        self.total = self.total * (1 - self.discount / 100)
-        print(f"After the discount, the total comes to ${self.total:.2f}.")
+        self.total = int(self.total * (1 - self.discount / 100))
+        print(f"After the discount, the total comes to ${self.total}.")
  
     def void_last_transaction(self):
         """Undo the most recent add_item call."""
